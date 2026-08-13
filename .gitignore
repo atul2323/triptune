@@ -4,7 +4,7 @@ dist-ssr/
 
 # Dependencies
 node_modules/
-
+triptune/
 # Environment variables — NEVER commit secrets!
 .env
 .env.local
