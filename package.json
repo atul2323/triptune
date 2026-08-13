@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "npx tsc && vite build",
     "preview": "vite preview",
-    "vercel-build": "npx tsc && vite build"
+    "vercel-build": "vite build"
   },
   "dependencies": {
     "clsx": "^2.1.0",
